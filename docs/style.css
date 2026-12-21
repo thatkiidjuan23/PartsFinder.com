@@ -497,6 +497,17 @@ h1 span {
   font-size: 9px;
 }
 
+.sitelock-badge {
+  display: inline-flex;
+  align-items: center;
+}
+
+.sitelock-badge img {
+  display: block;
+  width: 120px;
+  height: auto;
+}
+
 .footer-brand {
   font-size: 14px;
 }
