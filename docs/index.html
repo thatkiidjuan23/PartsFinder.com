@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4f0">
+    <meta name="description" content="Tell us what car or truck part you need and PartsFinder will help track it down.">
+    <title>PartsFinder — Find the part you need</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script>
+      window.formspree = window.formspree || function () {
+        (formspree.q = formspree.q || []).push(arguments);
+      };
+      formspree("initForm", { formElement: "#parts-form", formId: "xjyrarqz" });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="PartsFinder home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Parts<span class="brand-light">Finder</span></span>
+      </a>
+      <a class="header-link" href="#request">Request a part <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> THE RIGHT PART, WITHOUT THE RUNAROUND</p>
+          <h1 id="hero-title">Need a part?<br><span>Let’s find it.</span></h1>
+          <p class="hero-description">Tell us what you’re looking for. We’ll track down the right fit for your car or truck and get back to you.</p>
+          <a class="hero-cta" href="#request">Tell us what you need <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✓</span> No pressure. Just a straightforward parts request.</div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Illustration of a blue pickup truck">
+          <div class="art-label"><span class="art-label-dot"></span> YOUR NEXT PART IS OUT THERE</div>
+          <svg class="truck" viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M66 212h28l27-80c7-21 25-35 47-35h152c23 0 42 13 52 33l40 82h33c22 0 40 18 40 40v27H58v-35c0-18 2-32 8-32Z" fill="#111111"/>
+            <path d="m125 165 17-44c5-13 17-21 31-21h52v65H125Z" fill="#ff9d45"/>
+            <path d="M242 100h78c16 0 30 9 37 23l24 42H242V100Z" fill="#ff9d45"/>
+            <path d="M390 169h98l22 43H410l-20-43Z" fill="#ff7a00"/>
+            <path d="M111 185h139v37H99l12-37Zm143 0h103l17 37H254v-37Z" fill="#ffffff"/>
+            <path d="M390 185h89l9 18h-89l-9-18Z" fill="#ffffff"/>
+            <path d="M67 220h443v39H67v-39Z" fill="#ff7a00"/>
+            <path d="M171 229a47 47 0 1 0 0 94 47 47 0 0 0 0-94Zm0 24a23 23 0 1 1 0 46 23 23 0 0 1 0-46Zm236-24a47 47 0 1 0 0 94 47 47 0 0 0 0-94Zm0 24a23 23 0 1 1 0 46 23 23 0 0 1 0-46Z" fill="#111111"/>
+            <path d="M171 245a31 31 0 1 0 0 62 31 31 0 0 0 0-62Zm236 0a31 31 0 1 0 0 62 31 31 0 0 0 0-62Z" fill="#d9d9d9"/>
+            <path d="M171 260a16 16 0 1 0 0 32 16 16 0 0 0 0-32Zm236 0a16 16 0 1 0 0 32 16 16 0 0 0 0-32Z" fill="#777777"/>
+            <path d="M513 207h15c7 0 12 5 12 12v17h-18l-9-29Z" fill="#ff7a00"/>
+            <path d="M59 218H47c-6 0-11 5-11 11v9h22l1-20Z" fill="#ffffff"/>
+          </svg>
+          <div class="art-caption"><span>01</span> A better way to find the parts you need.</div>
+          <span class="art-spark spark-one" aria-hidden="true">✳</span>
+          <span class="art-spark spark-two" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="request-section" id="request" aria-labelledby="request-title">
+        <div class="request-intro">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> PARTS REQUEST</p>
+          <h2 id="request-title">Let’s get the<br>details right.</h2>
+          <p>A few details help us find a part that fits your vehicle. Fields marked with <span aria-hidden="true">*</span> are required.</p>
+          <div class="privacy-note"><span aria-hidden="true">↳</span> Your details are only used to respond to this request.</div>
+        </div>
+
+        <form id="parts-form" class="request-form" action="https://formspree.io/f/xjyrarqz" method="POST">
+          <input type="hidden" name="_subject" value="New parts request">
+          <div class="form-heading"><span>01</span><h3>Your vehicle</h3></div>
+          <div class="field-grid">
+            <label class="field">
+              <span>Vehicle type <span class="required">*</span></span>
+              <select id="vehicle-type" name="Vehicle type" data-fs-field required>
+                <option value="" selected disabled>Select type</option>
+                <option value="Car">Car</option>
+                <option value="Truck">Truck</option>
+                <option value="SUV">SUV</option>
+                <option value="Van">Van</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Year <span class="required">*</span></span>
+              <select id="vehicle-year" name="Vehicle year" data-fs-field required>
+                <option value="" selected disabled>Select year</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Make <span class="required">*</span></span>
+              <select id="vehicle-make" name="Vehicle make" data-fs-field required>
+                <option value="" selected disabled>Select make</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Model <span class="required">*</span></span>
+              <input type="text" name="Vehicle model" placeholder="e.g. F-150, Civic" data-fs-field required>
+            </label>
+          </div>
+
+          <div class="form-heading form-heading-spaced"><span>02</span><h3>The part you need</h3></div>
+          <label class="field">
+            <span>Part name or description <span class="required">*</span></span>
+            <input type="text" name="Part needed" placeholder="e.g. front passenger-side headlight" data-fs-field required>
+          </label>
+          <label class="field">
+            <span>Anything else we should know? <span class="optional">OPTIONAL</span></span>
+            <textarea name="Additional details" rows="3" placeholder="Part number, trim, engine size, condition preference…" data-fs-field></textarea>
+          </label>
+
+          <div class="form-heading form-heading-spaced"><span>03</span><h3>How to reach you</h3></div>
+          <div class="field-grid">
+            <label class="field">
+              <span>Your name <span class="required">*</span></span>
+              <input type="text" name="Name" autocomplete="name" placeholder="First and last name" data-fs-field required>
+            </label>
+            <label class="field">
+              <span>Email address <span class="required">*</span></span>
+              <input type="email" name="Email" autocomplete="email" placeholder="you@example.com" data-fs-field required>
+            </label>
+            <label class="field field-full">
+              <span>Phone number <span class="optional">OPTIONAL</span></span>
+              <input type="tel" name="Phone" autocomplete="tel" placeholder="(555) 555-0123" data-fs-field>
+            </label>
+          </div>
+
+          <button class="submit-button" type="submit" data-fs-submit-btn>Send my parts request <span aria-hidden="true">↗</span></button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite" data-fs-success></p>
+          <p id="form-error" class="form-status error" role="alert" aria-live="assertive" data-fs-error></p>
+          <p class="form-footnote">We’ll only use your information to follow up about this request.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="PartsFinder home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Parts<span class="brand-light">Finder</span></span>
+      </a>
+      <span>Good parts. Better days on the road.</span>
+      <span class="footer-year">© <span id="current-year"></span> PartsFinder</span>
+    </footer>
+  </body>
+</html>
